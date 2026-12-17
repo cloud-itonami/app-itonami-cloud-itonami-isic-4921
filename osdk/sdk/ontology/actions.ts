@@ -1,5 +1,3 @@
-export { activateRoute } from './actions/activateRoute.js';
-export { certifyDriverFitness } from './actions/certifyDriverFitness.js';
-export { dispatchNewTrip } from './actions/dispatchNewTrip.js';
-export { flagVehicleDefect } from './actions/flagVehicleDefect.js';
-export { scheduleMaintenance } from './actions/scheduleMaintenance.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';
